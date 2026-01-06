@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<script src="script.js"></script>
+
+<body>
+    <header>
+        <div class="header-top">
+            <div class="social-media">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="contact">
+                <span><i class="fas fa-phone"></i> Live Chat | Call +84 915 118 628</span>
+            </div>
+            <div class="language">
+                <span><i class="fas fa-globe"></i> English</span>
+                <span>Deutsch</span>
+                <span>Espanol</span>
+                <span>Francais</span>
+                <span>Italiano</span>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <div class="header-logo">
+                    <a href="home.html">
+                        <img src="images/Logo.png" alt="S" class="logo-stay" />
+                    </a>
+                </div>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="nav-menu" id="navMenu">
+                    <div class="menu-item">
+                        <a href="#destinations" class="nav-link">DESTINATIONS</a>
+                        <div class="mega-menu">
+                            <div class="mega-grid">
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>VIETNAM</span></a>
+                                </div>
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>LAOS</span></a>
+                                </div>
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>CAMBODIA</span></a>
+                                </div>
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>THAILAND</span></a>
+                                </div>
+                            </div>
+                            <button class="mega-footer-btn">Multi-Country</button>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <a href="#tours" class="nav-link">TOURS</a>
+                        <div class="mega-menu tours-menu">
+                            <div class="tour-grid">
+                                <div class="tour-column">
+                                    <button class="tour-btn">By Destinations</button>
+                                    <ul>
+                                        <li>Vietnam</li>
+                                        <li>Laos</li>
+                                        <li>Cambodia</li>
+                                        <li>Thailand</li>
+                                        <li>Multi-Destinations</li>
+                                    </ul>
+                                </div>
+
+                                <div class="tour-column">
+                                    <button class="tour-btn">By Themes</button>
+                                    <ul>
+                                        <li>Family</li>
+                                        <li>Couple</li>
+                                        <li>Luxury</li>
+                                        <li>Authentic</li>
+                                        <li>Relax</li>
+                                    </ul>
+                                </div>
+
+                                <div class="tour-column">
+                                    <button class="tour-btn">Suggested Combination</button>
+                                    <ul>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                    </ul>
+                                </div>
+
+                                <div class="tour-column">
+                                    <button class="tour-btn">Duration</button>
+                                    <ul>
+                                        <li>1–5 days</li>
+                                        <li>6–10 days</li>
+                                        <li>11–15 days</li>
+                                        <li>7-12 days</li>
+                                        <li>> 15 days</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <a href="#about" class="nav-link">ABOUT US</a>
+                        <div class="mega-menu about-menu">
+                            <div class="about-grid">
+                                <div class="about-left">
+                                    <img src="images/Rectangle 51.png" alt="About Vietnamstay" />
+                                </div>
+                                <div class="about-right">
+                                    <div class="about-buttons">
+                                        <button class="about-btn" onclick="window.location.href='about_us.html'">About
+                                            Vietnamstay</button>
+                                        <button class="about-btn" onclick="window.location.href='our_services.html'">Our
+                                            Services</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="review.html">REVIEW</a>
+                    <button class="quote-btn" onclick="window.location.href='qoute.html'">REQUEST A QUOTE</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="itinerary-banner">
+        <h1>VIETNAM TRAVEL</h1>
+    </section>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-services">
+        <a href="home.html">Home</a>
+        <span>></span>
+        <p>Request a Quote</p>
+    </div>
+
+    <div class="text-header">
+        <p>We provide tailor-made private tour packages to Vietnam & Indochina.<br>
+            By filling up this form, you help us better understand your needs and wants in order to create an itinerary
+            that matches you.</p>
+    </div>
+
+    <div class="form-containers">
+        <form id="quoteForm">
+            <!-- TRIP DETAILS SECTION -->
+            <div class="form-section">
+                <h2 class="section-title">YOUR TRIP DETAILS</h2>
+
+                <!-- Destinations -->
+                <div class="form-groups">
+                    <label class="form-label">Destination(s) <span class="required">*</span></label>
+                    <div class="checkbox-grid">
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="vietnam" name="destination" value="Vietnam">
+                            <label for="vietnam">Vietnam</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="laos" name="destination" value="Laos">
+                            <label for="laos">Laos</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="cambodia" name="destination" value="Cambodia">
+                            <label for="cambodia">Cambodia</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="thailand" name="destination" value="Thailand">
+                            <label for="thailand">Thailand</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="japan" name="destination" value="Japan">
+                            <label for="japan">Japan</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="china" name="destination" value="China">
+                            <label for="china">China</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="korea" name="destination" value="Korea">
+                            <label for="korea">Korea</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="bali" name="destination" value="Bali">
+                            <label for="bali">Bali</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="korea2" name="destination" value="Korea">
+                            <label for="korea2">Korea</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Departure Date and Duration -->
+                <div class="form-row">
+                    <div class="form-groups">
+                        <label class="form-label">Departure Date <span class="required">*</span></label>
+                        <div class="date-inputs">
+                            <div class="custom-select-container" id="select-month">
+                                <div class="custom-select-trigger">
+                                    <span>Month</span>
+                                    <i class="fa-solid fa-chevron-down"></i>
+                                </div>
+                                <div class="custom-options">
+                                    <div class="custom-option" data-value="01">January</div>
+                                    <div class="custom-option" data-value="02">February</div>
+                                    <div class="custom-option" data-value="03">March</div>
+                                    <div class="custom-option" data-value="04">April</div>
+                                    <div class="custom-option" data-value="05">May</div>
+                                    <div class="custom-option" data-value="06">June</div>
+                                    <div class="custom-option" data-value="07">July</div>
+                                    <div class="custom-option" data-value="08">August</div>
+                                    <div class="custom-option" data-value="09">September</div>
+                                    <div class="custom-option" data-value="10">October</div>
+                                    <div class="custom-option" data-value="11">November</div>
+                                    <div class="custom-option" data-value="12">December</div>
+                                </div>
+                                <input type="hidden" name="month" required>
+                            </div>
+                            <div class="custom-select-container">
+                                <div class="custom-select-trigger">
+                                    <span>Year</span>
+                                    <i class="fa-solid fa-chevron-down"></i>
+                                </div>
+                                <div class="custom-options">
+                                    <div class="custom-option" data-value="2024">2024</div>
+                                    <div class="custom-option" data-value="2025">2025</div>
+                                    <div class="custom-option" data-value="2026">2026</div>
+                                </div>
+                                <input type="hidden" name="year" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-groups">
+                        <label class="form-label">Duration <span class="required">*</span></label>
+                        <div class="custom-select-container">
+                            <div class="custom-select-trigger">
+                                <span>Select</span>
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </div>
+                            <div class="custom-options">
+                                <div class="custom-option" data-value="3 days">3 days</div>
+                                <div class="custom-option" data-value="4 days">4 days</div>
+                                <div class="custom-option" data-value="5 days">5 days</div>
+                                <div class="custom-option" data-value="6 days">6 days</div>
+                                <div class="custom-option" data-value="7 days">7 days</div>
+                            </div>
+                            <input type="hidden" name="duration" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group Size -->
+                <div class="form-groups">
+                    <label class="form-label">How many people in your group</label>
+                    <div class="group-inputs">
+                        <div class="input-wrapper">
+                            <input type="text" name="adults" placeholder="Adult(s)">
+                        </div>
+                        <div class="input-wrapper">
+                            <input type="text" name="children1" placeholder="Child(Ren)">
+                            <span class="input-note">(7-11 years old)</span>
+                        </div>
+                        <div class="input-wrapper">
+                            <input type="text" name="children2" placeholder="Child(Ren)">
+                            <span class="input-note">(2-6 years old)</span>
+                        </div>
+                        <div class="input-wrapper">
+                            <input type="text" name="infants" placeholder="Infant(s)">
+                            <span class="input-note">(0-2 years old)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accommodation Types -->
+                <div class="form-groups">
+                    <label class="form-label">Types of Accommodations</label>
+                    <div class="accommodation-grid">
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="luxury" name="accommodation" value="Luxury Top">
+                            <label for="luxury">Luxury Top</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="deluxe" name="accommodation" value="Deluxe 5*">
+                            <label for="deluxe">Deluxe 5 <span class="required">*</span></label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="superior" name="accommodation" value="Superior4*">
+                            <label for="superior">Superior4 <span class="required">*</span></label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="tourist" name="accommodation" value="Tourist 3*">
+                            <label for="tourist">Tourist 3 <span class="required">*</span></label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- YOUR INFORMATION SECTION -->
+            <div class="form-section">
+                <h2 class="section-title">YOUR INFORMATION</h2>
+
+                <div class="form-row-3">
+                    <div class="form-groups">
+                        <label class="form-label">Your name <span class="required">*</span></label>
+                        <div class="name-row">
+                            <input type="text" name="firstName" placeholder="First Name" required>
+                            <input type="text" name="lastName" placeholder="Last Name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-groups">
+                        <label class="form-label">Email <span class="required">*</span></label>
+                        <input type="email" name="email" placeholder="Enter Your Email"
+                            style="padding: 10px; border: 1px solid #ddd; border-radius: 5px; background-color: #F5F5F1;"
+                            required>
+                    </div>
+
+                    <div class="form-groups">
+                        <label class="form-label">Phone number <span class="required">*</span></label>
+                        <div class="phone-group">
+                            <div class="custom-select-container">
+                                <div class="custom-select-trigger">
+                                    <span>US(+1)</span>
+                                    <i class="fa-solid fa-chevron-down"></i>
+                                </div>
+                                <div class="custom-options">
+                                    <div class="custom-option" data-value="US(+1)">US(+1)</div>
+                                    <div class="custom-option" data-value="UK(+44)">UK(+44)</div>
+                                    <div class="custom-option" data-value="VN(+84)">VN(+84)</div>
+                                    <div class="custom-option" data-value="CN(+86)">CN(+86)</div>
+                                </div>
+                                <input type="hidden" name="phone" required>
+                            </div>
+                            <input type="tel" name="phone" placeholder="Phone Number" required
+                                style="padding: 10px; border: 1px solid #ddd; border-radius: 5px; background-color: #F5F5F1; flex: 1;">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gender-optionss">
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="mr" name="gender" value="Mr">
+                        <label for="mr">Mr.</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="mrs" name="gender" value="Mrs">
+                        <label for="mrs">Mrs.</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="others" name="gender" value="Others">
+                        <label for="others">Others</label>
+                    </div>
+                </div>
+
+                <!-- Nationality -->
+                <div class="form-row">
+                    <div class="form-groups">
+                        <label class="form-label">Nationality <span class="required">*</span></label>
+                        <div class="custom-select-container">
+                            <div class="custom-select-trigger">
+                                <span>Select</span>
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </div>
+                            <div class="custom-options">
+                                <div class="custom-option" data-value="USA">USA</div>
+                                <div class="custom-option" data-value="UK">UK</div>
+                                <div class="custom-option" data-value="Vietnam">Vietnam</div>
+                                <div class="custom-option" data-value="China">China</div>
+                            </div>
+                            <input type="hidden" name="phone" required>
+                        </div>
+                    </div>
+                    <div class="form-groups">
+                        <label class="form-label">How do you hear about us?</label>
+                        <div class="custom-select-container">
+                            <div class="custom-select-trigger">
+                                <span>Select</span>
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </div>
+                            <div class="custom-options">
+                                <div class="custom-option" data-value="Google Search">Google Search</div>
+                                <div class="custom-option" data-value="Social Media">Social Media</div>
+                                <div class="custom-option" data-value="Friend Recommendation">Friend Recommendation
+                                </div>
+                                <div class="custom-option" data-value="Advertisement">Advertisement</div>
+                            </div>
+                            <input type="hidden" name="phone" required>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SPECIAL REQUEST SECTION -->
+            <div class="form-section">
+                <h2 class="section-title">YOUR SPECIAL REQUEST</h2>
+                <div class="form-groups">
+                    <label class="form-label">Your special requests</label>
+                    <textarea class="textarea-field" name="specialRequest"
+                        placeholder="Optional - Tell Us If You Have Any Special Request"></textarea>
+                </div>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="button" class="submit-btn" onclick="window.location.href='confirm.html'">SEND</button>
+        </form>
+    </div>
+
+    <div class="text-footers">
+        <p>One of our travel experts will be in touch with you within 24 business hours.<br>
+            If you don't receive our confirmation email after 1 working day, please check your spam email. It may go to
+            your spam mailbox.</p>
+    </div>
+
+    <!-- Booking Steps -->
+    <section class="booking-steps">
+        <div class="container">
+            <h2>Book Your Tours with Ease</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <img src="images/Mail icon.png">
+                    </div>
+                    <h3>Request for Quote</h3>
+                    <p>Send us a FREE quote request via the customized travel form!</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <img src="images/Modify.png">
+                    </div>
+                    <h3>Modify the Tour</h3>
+                    <p>Once you receive your quote, you can adjust it to best suit your needs.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <img src="images/Confir.png">
+                    </div>
+                    <h3>Confirming Your Trip</h3>
+                    <p>Send us your trip confirmation and down payment will validate your order.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">
+                        <img src="images/Frame.png">
+                    </div>
+                    <h3>Booking Services</h3>
+                    <p>Once confirmed, Vietnam stay Travel goes to work to book the best services for you.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">05</div>
+                    <div class="step-icon">
+                        <img src="images/Group 70.png">
+                    </div>
+                    <h3>Happy Travel!</h3>
+                    <p>It’s time to pack your suitcase to take your desires to a new world to explore. Have a safe
+                        journey!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main container">
+            <!-- Cột 1 -->
+            <div class="footer-col about">
+                <div class="footer-logo">
+                    <img src="images/Logo.png" alt="S" class="logo-s" />
+                </div>
+                <div class="footer-about-row">
+                    <p>
+                        With more than 20 years of experience in creating customized tours for travelers, Vietnamstay
+                        commits to providing you with the highest standard of service along with authentic and unique
+                        experience for your vacations in Vietnam, Cambodia, Laos, Thailand, and more destinations in
+                        Asia.
+                    </p>
+                    <img src="images/TRip.png" alt="Tripadvisor" class="tripadvisor-badge" />
+                </div>
+            </div>
+            <div class="footer-links">
+                <!-- Cột 2 -->
+                <div class="footer-col">
+                    <h4>Destinations</h4>
+                    <ul>
+                        <li><a href="#">Vietnam</a></li>
+                        <li><a href="#">Laos</a></li>
+                        <li><a href="#">Cambodia</a></li>
+                        <li><a href="#">Thailand</a></li>
+                        <li><a href="#">China</a></li>
+                        <li><a href="#">Malaysia</a></li>
+                        <li><a href="#">Bali (Indonesia)</a></li>
+                        <li><a href="#">India</a></li>
+                        <li><a href="#">Japan</a></li>
+                        <li><a href="#">South Korea</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 3 -->
+                <div class="footer-col">
+                    <h4>Tour Styles</h4>
+                    <ul>
+                        <li><a href="#">Family</a></li>
+                        <li><a href="#">Couple</a></li>
+                        <li><a href="#">Luxury</a></li>
+                        <li><a href="#">Authentic</a></li>
+                        <li><a href="#">Relax</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 4 -->
+                <div class="footer-col">
+                    <h4>About us</h4>
+                    <ul>
+                        <li><a href="#">About Realistic Asia</a></li>
+                        <li><a href="#">Our Team</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Term and Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">News</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 5 -->
+                <div class="footer-col">
+                    <h4>Connect Us</h4>
+                    <div class="social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p>
+                        We know you are unique,<br> so we’re here to create<br> unique experiences for<br> you!
+                        <br><br>Share your ideas with us
+                    </p>
+                    <button class="make-enquiry">MAKE AN ENQUIRY</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Phần đăng ký -->
+    <div class="footer-subscribe">
+        <div class="container subscribe-inner">
+            <i class="fas fa-envelope"></i>
+            <form class="subscribe">
+                <input type="email" placeholder="Enter Your Email" required />
+            </form>
+            <button type="submit" class="subscribe-btn">SUBSCRIBE</button>
+        </div>
+    </div>
+
+    <!-- Phần bản quyền -->
+    <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+            <p>Copyright© Vietnamstay 2025, All Right Reserved</p>
+        </div>
+    </div>
+</body>
+
+</html>

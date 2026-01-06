@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<script src="script.js"></script>
+
+<body>
+    <header>
+        <div class="header-top">
+            <div class="social-media">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="contact">
+                <span><i class="fas fa-phone"></i> Live Chat | Call +84 915 118 628</span>
+            </div>
+            <div class="language">
+                <span><i class="fas fa-globe"></i> English</span>
+                <span>Deutsch</span>
+                <span>Espanol</span>
+                <span>Francais</span>
+                <span>Italiano</span>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <div class="header-logo">
+                    <a href="home.html">
+                        <img src="images/Logo.png" alt="S" class="logo-stay" />
+                    </a>
+                </div>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="nav-menu" id="navMenu">
+                    <div class="menu-item">
+                        <a href="#destinations" class="nav-link">DESTINATIONS</a>
+                        <div class="mega-menu">
+                            <div class="mega-grid">
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>VIETNAM</span></a>
+                                </div>
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>LAOS</span></a>
+                                </div>
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>CAMBODIA</span></a>
+                                </div>
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>THAILAND</span></a>
+                                </div>
+                            </div>
+                            <button class="mega-footer-btn">Multi-Country</button>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <a href="#tours" class="nav-link">TOURS</a>
+                        <div class="mega-menu tours-menu">
+                            <div class="tour-grid">
+                                <div class="tour-column">
+                                    <button class="tour-btn">By Destinations</button>
+                                    <ul>
+                                        <li>Vietnam</li>
+                                        <li>Laos</li>
+                                        <li>Cambodia</li>
+                                        <li>Thailand</li>
+                                        <li>Multi-Destinations</li>
+                                    </ul>
+                                </div>
+
+                                <div class="tour-column">
+                                    <button class="tour-btn">By Themes</button>
+                                    <ul>
+                                        <li>Family</li>
+                                        <li>Couple</li>
+                                        <li>Luxury</li>
+                                        <li>Authentic</li>
+                                        <li>Relax</li>
+                                    </ul>
+                                </div>
+
+                                <div class="tour-column">
+                                    <button class="tour-btn">Suggested Combination</button>
+                                    <ul>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                    </ul>
+                                </div>
+
+                                <div class="tour-column">
+                                    <button class="tour-btn">Duration</button>
+                                    <ul>
+                                        <li>1–5 days</li>
+                                        <li>6–10 days</li>
+                                        <li>11–15 days</li>
+                                        <li>7-12 days</li>
+                                        <li>> 15 days</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <a href="#about" class="nav-link">ABOUT US</a>
+                        <div class="mega-menu about-menu">
+                            <div class="about-grid">
+                                <div class="about-left">
+                                    <img src="images/Rectangle 51.png" alt="About Vietnamstay" />
+                                </div>
+                                <div class="about-right">
+                                    <div class="about-buttons">
+                                        <button class="about-btn" onclick="window.location.href='about_us.html'">About
+                                            Vietnamstay</button>
+                                        <button class="about-btn" onclick="window.location.href='our_services.html'">Our
+                                            Services</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="review.html">REVIEW</a>
+                    <button class="quote-btn" onclick="window.location.href='qoute.html'">REQUEST A QUOTE</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="itinerary-banner">
+        <h1>VIETNAM TOURS</h1>
+    </section>
+
+    <div class="breadcrumb-services">
+        <a href="home.html">Home</a>
+        <span>></span>
+        <p>Destination</p>
+        <span>></span>
+        <p>Vietnam</p>
+        <span>></span>
+        <p>Vietnam Tours</p>
+    </div>
+
+    <section class="vietnam-tours">
+        <h2>Tours to Vietnam</h2>
+        <p>Customised itineraries, private services, attentive staff, experienced tour guides.... are all for your
+            perfect Vietnam vacations!<br>
+            With so much available, Vietnam is the ideal multi-activity destination for your vacations and VietnamStay
+            is here to create a customized Vietnam tour for you</p>
+
+        <div class="form-group">
+            <div class="select-row">
+                <div class="custom-selects" data-name="nationality">
+                    <div class="custom-selects-trigger">
+                        <span>Destination</span>
+                    </div>
+                    <div class="custom-selects-options">
+                        <div class="custom-selects-option" data-value="us">Hanoi</div>
+                        <div class="custom-selects-option" data-value="uk">Ho Chi Minh City</div>
+                        <div class="custom-selects-option" data-value="ca">Sapa</div>
+                        <div class="custom-selects-option" data-value="au">Halong Bay</div>
+                        <div class="custom-selects-option" data-value="de">Da Nang/Hoi An</div>
+                        <div class="custom-selects-option" data-value="de">Nha Trang</div>
+                        <div class="custom-selects-option" data-value="de">Phu Quoc</div>
+                    </div>
+                </div>
+                <div class="custom-selects" data-name="nationality">
+                    <div class="custom-selects-trigger">
+                        <span>Tour style</span>
+                    </div>
+                    <div class="custom-selects-options">
+                        <div class="custom-selects-option" data-value="us">Family</div>
+                        <div class="custom-selects-option" data-value="uk">Couple</div>
+                        <div class="custom-selects-option" data-value="ca">Luxury</div>
+                        <div class="custom-selects-option" data-value="au">Authentic</div>
+                        <div class="custom-selects-option" data-value="de">Relax</div>
+                        <div class="custom-selects-option" data-value="de">Adventure</div>
+                    </div>
+                </div>
+                <div class="custom-selects" data-name="nationality">
+                    <div class="custom-selects-trigger">
+                        <span>Duration</span>
+                    </div>
+                    <div class="custom-selects-options">
+                        <div class="custom-selects-option" data-value="us">1-5 days</div>
+                        <div class="custom-selects-option" data-value="uk">6-10 days</div>
+                        <div class="custom-selects-option" data-value="ca">11-15 days</div>
+                        <div class="custom-selects-option" data-value="au">> 15 days</div>
+                    </div>
+                </div>
+                <button class="srh-btn">SEARCH</button>
+            </div>
+        </div>
+
+        <div class="tourss-grid">
+            <div class="tour-card">
+                <img src="images/adobestock_337232364.png" alt="">
+                <div class="tour-info">
+                    <h3>Vietnam Vacation</h3>
+
+                    <div class="address">
+                        <div class="address-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Hanoi - Halong Bay - Hoi An - Ho Chi Minh City - Siem Reap</span>
+                        </div>
+                    </div>
+
+                    <div class="tour-tags">
+                        <span>VNM01</span>
+                        <span>Vietnam</span>
+                        <span>16 days</span>
+                        <span>For couple</span>
+                    </div>
+
+                    <div class="discover">
+                        <ul>
+                            <li>Experiencing the Allure of Exotic Hanoi</li>
+                            <li>Cruising the UNESCO Heritage Site, Halong Bay</li>
+                            <li>Discover Ancient Hoi An</li>
+                            <li>Journey Along the Mighty Waterways</li>
+                            <li>Vibrant Ho Chi Minh City and the Fascinating Cu Chi Tunnels</li>
+                            <li>Explore the Mystical Angkor Temples</li>
+                        </ul>
+                    </div>
+
+                    <div class="tour-bottom">
+                        <div class="price-text">
+                            From <span>1500 USD</span>
+                        </div>
+                        <button class="details-btn" onclick="window.location.href='itinerary.html'">
+                            Details <img src="images/eye.png" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <img src="images/adobestock_337232364 (1).png" alt="">
+                <div class="tour-info">
+                    <h3>Vietnam Holiday</h3>
+
+                    <div class="address">
+                        <div class="address-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Hanoi - Halong Bay - Hoi An - Ho Chi Minh City - Siem Reap</span>
+                        </div>
+                    </div>
+
+                    <div class="tour-tags">
+                        <span>VNM01</span>
+                        <span>Vietnam</span>
+                        <span>16 days</span>
+                        <span>For couple</span>
+                    </div>
+
+                    <div class="discover">
+                        <ul>
+                            <li>Experiencing the Allure of Exotic Hanoi</li>
+                            <li>Cruising the UNESCO Heritage Site, Halong Bay</li>
+                            <li>Discover Ancient Hoi An</li>
+                            <li>Journey Along the Mighty Waterways</li>
+                            <li>Vibrant Ho Chi Minh City and the Fascinating Cu Chi Tunnels</li>
+                            <li>Explore the Mystical Angkor Temples</li>
+                        </ul>
+                    </div>
+
+                    <div class="tour-bottom">
+                        <div class="price-text">
+                            From <span>1500 USD</span>
+                        </div>
+                        <button class="details-btn" onclick="window.location.href='itinerary.html'">
+                            Details <img src="images/eye.png" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <img src="images/adobestock_337232364 (2).png" alt="">
+                <div class="tour-info">
+                    <h3>The Pearls of Indochina</h3>
+
+                    <div class="address">
+                        <div class="address-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Hanoi - Halong Bay - Hoi An - Ho Chi Minh City - Siem Reap</span>
+                        </div>
+                    </div>
+
+                    <div class="tour-tags">
+                        <span>VNM01</span>
+                        <span>Vietnam</span>
+                        <span>16 days</span>
+                        <span>For couple</span>
+                    </div>
+
+                    <div class="discover">
+                        <ul>
+                            <li>Experiencing the Allure of Exotic Hanoi</li>
+                            <li>Cruising the UNESCO Heritage Site, Halong Bay</li>
+                            <li>Discover Ancient Hoi An</li>
+                            <li>Journey Along the Mighty Waterways</li>
+                            <li>Vibrant Ho Chi Minh City and the Fascinating Cu Chi Tunnels</li>
+                            <li>Explore the Mystical Angkor Temples</li>
+                        </ul>
+                    </div>
+
+                    <div class="tour-bottom">
+                        <div class="price-text">
+                            From <span>1500 USD</span>
+                        </div>
+                        <button class="details-btn" onclick="window.location.href='itinerary.html'">
+                            Details <img src="images/eye.png" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <img src="images/adobestock_337232364.png" alt="">
+                <div class="tour-info">
+                    <h3>Vietnam Vacation</h3>
+
+                    <div class="address">
+                        <div class="address-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Hanoi - Halong Bay - Hoi An - Ho Chi Minh City - Siem Reap</span>
+                        </div>
+                    </div>
+
+                    <div class="tour-tags">
+                        <span>VNM01</span>
+                        <span>Vietnam</span>
+                        <span>16 days</span>
+                        <span>For couple</span>
+                    </div>
+
+                    <div class="discover">
+                        <ul>
+                            <li>Experiencing the Allure of Exotic Hanoi</li>
+                            <li>Cruising the UNESCO Heritage Site, Halong Bay</li>
+                            <li>Discover Ancient Hoi An</li>
+                            <li>Journey Along the Mighty Waterways</li>
+                            <li>Vibrant Ho Chi Minh City and the Fascinating Cu Chi Tunnels</li>
+                            <li>Explore the Mystical Angkor Temples</li>
+                        </ul>
+                    </div>
+
+                    <div class="tour-bottom">
+                        <div class="price-text">
+                            From <span>1500 USD</span>
+                        </div>
+                        <button class="details-btn" onclick="window.location.href='itinerary.html'">
+                            Details <img src="images/eye.png" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <img src="images/adobestock_337232364 (1).png" alt="">
+                <div class="tour-info">
+                    <h3>Vietnam Holiday</h3>
+
+                    <div class="address">
+                        <div class="address-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Hanoi - Halong Bay - Hoi An - Ho Chi Minh City - Siem Reap</span>
+                        </div>
+                    </div>
+
+                    <div class="tour-tags">
+                        <span>VNM01</span>
+                        <span>Vietnam</span>
+                        <span>16 days</span>
+                        <span>For couple</span>
+                    </div>
+
+                    <div class="discover">
+                        <ul>
+                            <li>Experiencing the Allure of Exotic Hanoi</li>
+                            <li>Cruising the UNESCO Heritage Site, Halong Bay</li>
+                            <li>Discover Ancient Hoi An</li>
+                            <li>Journey Along the Mighty Waterways</li>
+                            <li>Vibrant Ho Chi Minh City and the Fascinating Cu Chi Tunnels</li>
+                            <li>Explore the Mystical Angkor Temples</li>
+                        </ul>
+                    </div>
+
+                    <div class="tour-bottom">
+                        <div class="price-text">
+                            From <span>1500 USD</span>
+                        </div>
+                        <button class="details-btn" onclick="window.location.href='itinerary.html'">
+                            Details <img src="images/eye.png" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <img src="images/adobestock_337232364 (2).png" alt="">
+                <div class="tour-info">
+                    <h3>The Pearls of Indochina</h3>
+
+                    <div class="address">
+                        <div class="address-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Hanoi - Halong Bay - Hoi An - Ho Chi Minh City - Siem Reap</span>
+                        </div>
+                    </div>
+
+                    <div class="tour-tags">
+                        <span>VNM01</span>
+                        <span>Vietnam</span>
+                        <span>16 days</span>
+                        <span>For couple</span>
+                    </div>
+
+                    <div class="discover">
+                        <ul>
+                            <li>Experiencing the Allure of Exotic Hanoi</li>
+                            <li>Cruising the UNESCO Heritage Site, Halong Bay</li>
+                            <li>Discover Ancient Hoi An</li>
+                            <li>Journey Along the Mighty Waterways</li>
+                            <li>Vibrant Ho Chi Minh City and the Fascinating Cu Chi Tunnels</li>
+                            <li>Explore the Mystical Angkor Temples</li>
+                        </ul>
+                    </div>
+
+                    <div class="tour-bottom">
+                        <div class="price-text">
+                            From <span>1500 USD</span>
+                        </div>
+                        <button class="details-btn" onclick="window.location.href='itinerary.html'">
+                            Details <img src="images/eye.png" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <img src="images/adobestock_337232364.png" alt="">
+                <div class="tour-info">
+                    <h3>Vietnam Vacation</h3>
+
+                    <div class="address">
+                        <div class="address-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Hanoi - Halong Bay - Hoi An - Ho Chi Minh City - Siem Reap</span>
+                        </div>
+                    </div>
+
+                    <div class="tour-tags">
+                        <span>VNM01</span>
+                        <span>Vietnam</span>
+                        <span>16 days</span>
+                        <span>For couple</span>
+                    </div>
+
+                    <div class="discover">
+                        <ul>
+                            <li>Experiencing the Allure of Exotic Hanoi</li>
+                            <li>Cruising the UNESCO Heritage Site, Halong Bay</li>
+                            <li>Discover Ancient Hoi An</li>
+                            <li>Journey Along the Mighty Waterways</li>
+                            <li>Vibrant Ho Chi Minh City and the Fascinating Cu Chi Tunnels</li>
+                            <li>Explore the Mystical Angkor Temples</li>
+                        </ul>
+                    </div>
+
+                    <div class="tour-bottom">
+                        <div class="price-text">
+                            From <span>1500 USD</span>
+                        </div>
+                        <button class="details-btn" onclick="window.location.href='itinerary.html'">
+                            Details <img src="images/eye.png" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <img src="images/adobestock_337232364 (1).png" alt="">
+                <div class="tour-info">
+                    <h3>Vietnam Holiday</h3>
+
+                    <div class="address">
+                        <div class="address-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Hanoi - Halong Bay - Hoi An - Ho Chi Minh City - Siem Reap</span>
+                        </div>
+                    </div>
+
+                    <div class="tour-tags">
+                        <span>VNM01</span>
+                        <span>Vietnam</span>
+                        <span>16 days</span>
+                        <span>For couple</span>
+                    </div>
+
+                    <div class="discover">
+                        <ul>
+                            <li>Experiencing the Allure of Exotic Hanoi</li>
+                            <li>Cruising the UNESCO Heritage Site, Halong Bay</li>
+                            <li>Discover Ancient Hoi An</li>
+                            <li>Journey Along the Mighty Waterways</li>
+                            <li>Vibrant Ho Chi Minh City and the Fascinating Cu Chi Tunnels</li>
+                            <li>Explore the Mystical Angkor Temples</li>
+                        </ul>
+                    </div>
+
+                    <div class="tour-bottom">
+                        <div class="price-text">
+                            From <span>1500 USD</span>
+                        </div>
+                        <button class="details-btn" onclick="window.location.href='itinerary.html'">
+                            Details <img src="images/eye.png" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <img src="images/adobestock_337232364 (2).png" alt="">
+                <div class="tour-info">
+                    <h3>The Pearls of Indochina</h3>
+
+                    <div class="address">
+                        <div class="address-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Hanoi - Halong Bay - Hoi An - Ho Chi Minh City - Siem Reap</span>
+                        </div>
+                    </div>
+
+                    <div class="tour-tags">
+                        <span>VNM01</span>
+                        <span>Vietnam</span>
+                        <span>16 days</span>
+                        <span>For couple</span>
+                    </div>
+
+                    <div class="discover">
+                        <ul>
+                            <li>Experiencing the Allure of Exotic Hanoi</li>
+                            <li>Cruising the UNESCO Heritage Site, Halong Bay</li>
+                            <li>Discover Ancient Hoi An</li>
+                            <li>Journey Along the Mighty Waterways</li>
+                            <li>Vibrant Ho Chi Minh City and the Fascinating Cu Chi Tunnels</li>
+                            <li>Explore the Mystical Angkor Temples</li>
+                        </ul>
+                    </div>
+
+                    <div class="tour-bottom">
+                        <div class="price-text">
+                            From <span>1500 USD</span>
+                        </div>
+                        <button class="details-btn" onclick="window.location.href='itinerary.html'">
+                            Details <img src="images/eye.png" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="pagination">
+            <button><i class="fas fa-angle-double-left"></i></button>
+            <button><i class="fas fa-angle-left"></i></button>
+            <button class="active">1</button>
+            <button>2</button>
+            <button>3</button>
+            <button>4</button>
+            <button><i class="fas fa-angle-right"></i></button>
+            <button><i class="fas fa-angle-double-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="contact-cta1">
+        <h2>Already have ideas in mind?</h2>
+        <p>Share with us and Let’s create your own itinerary!</p>
+        <button class="contact-btn" onclick="window.location.href='qoute.html'">MAKE AN ENQUIRY</button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main container">
+            <!-- Cột 1 -->
+            <div class="footer-col about">
+                <div class="footer-logo">
+                    <img src="images/Logo.png" alt="S" class="logo-s" />
+                </div>
+                <div class="footer-about-row">
+                    <p>
+                        With more than 20 years of experience in creating customized tours for travelers, Vietnamstay
+                        commits to providing you with the highest standard of service along with authentic and unique
+                        experience for your vacations in Vietnam, Cambodia, Laos, Thailand, and more destinations in
+                        Asia.
+                    </p>
+                    <img src="images/TRip.png" alt="Tripadvisor" class="tripadvisor-badge" />
+                </div>
+            </div>
+            <div class="footer-links">
+                <!-- Cột 2 -->
+                <div class="footer-col">
+                    <h4>Destinations</h4>
+                    <ul>
+                        <li><a href="#">Vietnam</a></li>
+                        <li><a href="#">Laos</a></li>
+                        <li><a href="#">Cambodia</a></li>
+                        <li><a href="#">Thailand</a></li>
+                        <li><a href="#">China</a></li>
+                        <li><a href="#">Malaysia</a></li>
+                        <li><a href="#">Bali (Indonesia)</a></li>
+                        <li><a href="#">India</a></li>
+                        <li><a href="#">Japan</a></li>
+                        <li><a href="#">South Korea</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 3 -->
+                <div class="footer-col">
+                    <h4>Tour Styles</h4>
+                    <ul>
+                        <li><a href="#">Family</a></li>
+                        <li><a href="#">Couple</a></li>
+                        <li><a href="#">Luxury</a></li>
+                        <li><a href="#">Authentic</a></li>
+                        <li><a href="#">Relax</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 4 -->
+                <div class="footer-col">
+                    <h4>About us</h4>
+                    <ul>
+                        <li><a href="#">About Realistic Asia</a></li>
+                        <li><a href="#">Our Team</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Term and Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">News</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 5 -->
+                <div class="footer-col">
+                    <h4>Connect Us</h4>
+                    <div class="social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p>
+                        We know you are unique,<br> so we’re here to create<br> unique experiences for<br> you!
+                        <br><br>Share your ideas with us
+                    </p>
+                    <button class="make-enquiry">MAKE AN ENQUIRY</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Phần đăng ký -->
+    <div class="footer-subscribe">
+        <div class="container subscribe-inner">
+            <i class="fas fa-envelope"></i>
+            <form class="subscribe">
+                <input type="email" placeholder="Enter Your Email" required />
+            </form>
+            <button type="submit" class="subscribe-btn">SUBSCRIBE</button>
+        </div>
+    </div>
+
+    <!-- Phần bản quyền -->
+    <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+            <p>Copyright© Vietnamstay 2025, All Right Reserved</p>
+        </div>
+    </div>
+</body>
+
+</html>

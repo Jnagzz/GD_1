@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<script src="script.js"></script>
+
+<body>
+    <header>
+        <div class="header-top">
+            <div class="social-media">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="contact">
+                <span><i class="fas fa-phone"></i> Live Chat | Call +84 915 118 628</span>
+            </div>
+            <div class="language">
+                <span><i class="fas fa-globe"></i> English</span>
+                <span>Deutsch</span>
+                <span>Espanol</span>
+                <span>Francais</span>
+                <span>Italiano</span>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <div class="header-logo">
+                    <a href="home.html">
+                        <img src="images/Logo.png" alt="S" class="logo-stay" />
+                    </a>
+                </div>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="nav-menu" id="navMenu">
+                    <div class="menu-item">
+                        <a href="#destinations" class="nav-link">DESTINATIONS</a>
+                        <div class="mega-menu">
+                            <div class="mega-grid">
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>VIETNAM</span></a>
+                                </div>
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>LAOS</span></a>
+                                </div>
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>CAMBODIA</span></a>
+                                </div>
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>THAILAND</span></a>
+                                </div>
+                            </div>
+                            <button class="mega-footer-btn">Multi-Country</button>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <a href="#tours" class="nav-link">TOURS</a>
+                        <div class="mega-menu tours-menu">
+                            <div class="tour-grid">
+                                <div class="tour-column">
+                                    <button class="tour-btn">By Destinations</button>
+                                    <ul>
+                                        <li>Vietnam</li>
+                                        <li>Laos</li>
+                                        <li>Cambodia</li>
+                                        <li>Thailand</li>
+                                        <li>Multi-Destinations</li>
+                                    </ul>
+                                </div>
+
+                                <div class="tour-column">
+                                    <button class="tour-btn">By Themes</button>
+                                    <ul>
+                                        <li>Family</li>
+                                        <li>Couple</li>
+                                        <li>Luxury</li>
+                                        <li>Authentic</li>
+                                        <li>Relax</li>
+                                    </ul>
+                                </div>
+
+                                <div class="tour-column">
+                                    <button class="tour-btn">Suggested Combination</button>
+                                    <ul>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                    </ul>
+                                </div>
+
+                                <div class="tour-column">
+                                    <button class="tour-btn">Duration</button>
+                                    <ul>
+                                        <li>1–5 days</li>
+                                        <li>6–10 days</li>
+                                        <li>11–15 days</li>
+                                        <li>7-12 days</li>
+                                        <li>> 15 days</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <a href="#about" class="nav-link">ABOUT US</a>
+                        <div class="mega-menu about-menu">
+                            <div class="about-grid">
+                                <div class="about-left">
+                                    <img src="images/Rectangle 51.png" alt="About Vietnamstay" />
+                                </div>
+                                <div class="about-right">
+                                    <div class="about-buttons">
+                                        <button class="about-btn" onclick="window.location.href='about_us.html'">About
+                                            Vietnamstay</button>
+                                        <button class="about-btn" onclick="window.location.href='our_services.html'">Our
+                                            Services</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="review.html">REVIEW</a>
+                    <button class="quote-btn" onclick="window.location.href='qoute.html'">REQUEST A QUOTE</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="reviews-banner">
+        <h1>Customer Reviews</h1>
+    </section>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <a href="home.html">Home</a>
+        <span>></span>
+        <p>Review</p>
+        <h2>Experiences Shared by <span>Our Customers</span></h2>
+        <p class="subtitle">
+            At Vietnamstay Travel, the quality of our services speaks for itself. Read the reviews below to see what our
+            customers had to say about their experiences with us in Vietnam, Laos, Cambodia, and Thailand.
+        </p>
+
+        <!-- Review Tabs -->
+        <div class="review-tabs">
+            <button class="active">From our Customers</button>
+            <button>Reviews on TripAdvisor</button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <section class="reviews-content">
+        <!-- Reviews Grid -->
+        <div class="reviews-grid">
+            <!-- Review Card 1 -->
+            <div class="review-item">
+                <div class="review-card">
+                    <h3>Visit of my ancestors land</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        Everything was organised by our travel agent Vivian so well from start to finish and keeping in
+                        touch throughout our trip to make sure all was going well.
+                    </p>
+                    <div class="reviewer-info">
+                        <img src="images/Ellipse 13.png" alt="Reviewer">
+                        <div class="reviewer-details">
+                            <h5>Sonia Marie Claire Herrington, Australia</h5>
+                            <p>(From March 28 to April 11, 2025)</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="view-more-btn" onclick="openModal()">VIEW MORE</button>
+            </div>
+
+            <!-- Review Card 2 -->
+            <div class="review-item">
+                <div class="review-card">
+                    <h3>Visit of my ancestors land</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        Everything was organised by our travel agent Vivian so well from start to finish and keeping in
+                        touch throughout our trip to make sure all was going well.
+                    </p>
+                    <div class="reviewer-info">
+                        <img src="images/Ellipse 13.png" alt="Reviewer">
+                        <div class="reviewer-details">
+                            <h5>Sonia Marie Claire Herrington, Australia</h5>
+                            <p>(From March 28 to April 11, 2025)</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="view-more-btn" onclick="openModal()">VIEW MORE</button>
+            </div>
+
+            <!-- Review Card 3 -->
+            <div class="review-item">
+                <div class="review-card">
+                    <h3>Visit of my ancestors land</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        Everything was organised by our travel agent Vivian so well from start to finish and keeping in
+                        touch throughout our trip to make sure all was going well.
+                    </p>
+                    <div class="reviewer-info">
+                        <img src="images/Ellipse 13.png" alt="Reviewer">
+                        <div class="reviewer-details">
+                            <h5>Sonia Marie Claire Herrington, Australia</h5>
+                            <p>(From March 28 to April 11, 2025)</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="view-more-btn" onclick="openModal()">VIEW MORE</button>
+            </div>
+
+            <!-- Review Card 4 -->
+            <div class="review-item">
+                <div class="review-card">
+                    <h3>Visit of my ancestors land</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        Everything was organised by our travel agent Vivian so well from start to finish and keeping in
+                        touch throughout our trip to make sure all was going well.
+                    </p>
+                    <div class="reviewer-info">
+                        <img src="images/Ellipse 13.png" alt="Reviewer">
+                        <div class="reviewer-details">
+                            <h5>Sonia Marie Claire Herrington, Australia</h5>
+                            <p>(From March 28 to April 11, 2025)</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="view-more-btn" onclick="openModal()">VIEW MORE</button>
+            </div>
+
+            <!-- Review Card 5 -->
+            <div class="review-item">
+                <div class="review-card">
+                    <h3>Visit of my ancestors land</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        Everything was organised by our travel agent Vivian so well from start to finish and keeping in
+                        touch throughout our trip to make sure all was going well.
+                    </p>
+                    <div class="reviewer-info">
+                        <img src="images/Ellipse 13.png" alt="Reviewer">
+                        <div class="reviewer-details">
+                            <h5>Sonia Marie Claire Herrington, Australia</h5>
+                            <p>(From March 28 to April 11, 2025)</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="view-more-btn" onclick="openModal()">VIEW MORE</button>
+            </div>
+
+            <!-- Review Card 6 -->
+            <div class="review-item">
+                <div class="review-card">
+                    <h3>Visit of my ancestors land</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        Everything was organised by our travel agent Vivian so well from start to finish and keeping in
+                        touch throughout our trip to make sure all was going well.
+                    </p>
+                    <div class="reviewer-info">
+                        <img src="images/Ellipse 13.png" alt="Reviewer">
+                        <div class="reviewer-details">
+                            <h5>Sonia Marie Claire Herrington, Australia</h5>
+                            <p>(From March 28 to April 11, 2025)</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="view-more-btn" onclick="openModal()">VIEW MORE</button>
+            </div>
+
+            <!-- Review Card 7 -->
+            <div class="review-item">
+                <div class="review-card">
+                    <h3>Visit of my ancestors land</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        Everything was organised by our travel agent Vivian so well from start to finish and keeping in
+                        touch throughout our trip to make sure all was going well.
+                    </p>
+                    <div class="reviewer-info">
+                        <img src="images/Ellipse 13.png" alt="Reviewer">
+                        <div class="reviewer-details">
+                            <h5>Sonia Marie Claire Herrington, Australia</h5>
+                            <p>(From March 28 to April 11, 2025)</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="view-more-btn" onclick="openModal()">VIEW MORE</button>
+            </div>
+
+            <!-- Review Card 8 -->
+            <div class="review-item">
+                <div class="review-card">
+                    <h3>Visit of my ancestors land</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        Everything was organised by our travel agent Vivian so well from start to finish and keeping in
+                        touch throughout our trip to make sure all was going well.
+                    </p>
+                    <div class="reviewer-info">
+                        <img src="images/Ellipse 13.png" alt="Reviewer">
+                        <div class="reviewer-details">
+                            <h5>Sonia Marie Claire Herrington, Australia</h5>
+                            <p>(From March 28 to April 11, 2025)</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="view-more-btn" onclick="openModal()">VIEW MORE</button>
+            </div>
+
+            <!-- Review Card 9 -->
+            <div class="review-item">
+                <div class="review-card">
+                    <h3>Visit of my ancestors land</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        Everything was organised by our travel agent Vivian so well from start to finish and keeping in
+                        touch throughout our trip to make sure all was going well.
+                    </p>
+                    <div class="reviewer-info">
+                        <img src="images/Ellipse 13.png" alt="Reviewer">
+                        <div class="reviewer-details">
+                            <h5>Sonia Marie Claire Herrington, Australia</h5>
+                            <p>(From March 28 to April 11, 2025)</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="view-more-btn" onclick="openModal()">VIEW MORE</button>
+            </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+            <button><i class="fas fa-angle-double-left"></i></button>
+            <button><i class="fas fa-angle-left"></i></button>
+            <button class="active">1</button>
+            <button>2</button>
+            <button>3</button>
+            <button>4</button>
+            <button><i class="fas fa-angle-right"></i></button>
+            <button><i class="fas fa-angle-double-right"></i></button>
+        </div>
+    </section>
+
+    <div class="modal-overlay" id="reviewModal" onclick="closeModal(event)">
+        <button class="close-btn" onclick="closeModal()">&times;</button>
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <div class="modal-body">
+                <div class="modal-header-content">
+                    <h2 class="modal-title">“Most Wonderful Experiences with VietnamStay”</h2>
+                    <p class="modal-tour-name">
+                        The Smile of Vietnam Tour
+                        <span class="modal-tour-date">(From March 28 to April 11, 2025)</span>
+                    </p>
+                </div>
+                <div class="modal-item">
+                    <img src="images/image 8.png" alt="Tour Image">
+                    <div class="modal-review-text">
+                        <p>This company continually provides excellence. They will customize a travel experience for
+                            you.
+                            They know all of the popular travel spots and even off-the-beaten-path locations....</p>
+
+                        <p>Our first trip was to Vietnam and our most recent trip was to Cambodia. This company
+                            continually
+                            provides excellence. They will customize a travel experience for you. They know all of the
+                            popular travel spots and even off-the-beaten-path locations. They provide drivers and tour
+                            guides for your trip. The tour guides are fluent in English and provide in-depth knowledge
+                            not
+                            only of the tourist sites, but they also provide insight into the culture and customs of the
+                            country you are visiting. They are flexible and will adjust your tour to the extent possible
+                            when unexpected circumstances come up. They also provide the very best accomodations
+                            available
+                            based on your level of choice (i.e. 5 star, 4 star...) and they are reasonably priced. You
+                            will
+                            not be disappointed using this company.</p>
+
+                        <p>Using this company will take out a lot of the stress inherent in visiting an unfamiliar
+                            country.</p>
+
+                        <p>Jeff & Susan from USA</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Steps -->
+    <section class="booking-steps">
+        <div class="container">
+            <h2>Book Your Tours with Ease</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <img src="images/Mail icon.png">
+                    </div>
+                    <h3>Request for Quote</h3>
+                    <p>Send us a FREE quote request via the customized travel form!</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <img src="images/Modify.png">
+                    </div>
+                    <h3>Modify the Tour</h3>
+                    <p>Once you receive your quote, you can adjust it to best suit your needs.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <img src="images/Confir.png">
+                    </div>
+                    <h3>Confirming Your Trip</h3>
+                    <p>Send us your trip confirmation and down payment will validate your order.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">
+                        <img src="images/Frame.png">
+                    </div>
+                    <h3>Booking Services</h3>
+                    <p>Once confirmed, Vietnam stay Travel goes to work to book the best services for you.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">05</div>
+                    <div class="step-icon">
+                        <img src="images/Group 70.png">
+                    </div>
+                    <h3>Happy Travel!</h3>
+                    <p>It’s time to pack your suitcase to take your desires to a new world to explore. Have a safe
+                        journey!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main container">
+            <!-- Cột 1 -->
+            <div class="footer-col about">
+                <div class="footer-logo">
+                    <img src="images/Logo.png" alt="S" class="logo-s" />
+                </div>
+                <div class="footer-about-row">
+                    <p>
+                        With more than 20 years of experience in creating customized tours for travelers, Vietnamstay
+                        commits to providing you with the highest standard of service along with authentic and unique
+                        experience for your vacations in Vietnam, Cambodia, Laos, Thailand, and more destinations in
+                        Asia.
+                    </p>
+                    <img src="images/TRip.png" alt="Tripadvisor" class="tripadvisor-badge" />
+                </div>
+            </div>
+            <div class="footer-links">
+                <!-- Cột 2 -->
+                <div class="footer-col">
+                    <h4>Destinations</h4>
+                    <ul>
+                        <li><a href="#">Vietnam</a></li>
+                        <li><a href="#">Laos</a></li>
+                        <li><a href="#">Cambodia</a></li>
+                        <li><a href="#">Thailand</a></li>
+                        <li><a href="#">China</a></li>
+                        <li><a href="#">Malaysia</a></li>
+                        <li><a href="#">Bali (Indonesia)</a></li>
+                        <li><a href="#">India</a></li>
+                        <li><a href="#">Japan</a></li>
+                        <li><a href="#">South Korea</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 3 -->
+                <div class="footer-col">
+                    <h4>Tour Styles</h4>
+                    <ul>
+                        <li><a href="#">Family</a></li>
+                        <li><a href="#">Couple</a></li>
+                        <li><a href="#">Luxury</a></li>
+                        <li><a href="#">Authentic</a></li>
+                        <li><a href="#">Relax</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 4 -->
+                <div class="footer-col">
+                    <h4>About us</h4>
+                    <ul>
+                        <li><a href="#">About Realistic Asia</a></li>
+                        <li><a href="#">Our Team</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Term and Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">News</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 5 -->
+                <div class="footer-col">
+                    <h4>Connect Us</h4>
+                    <div class="social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p>
+                        We know you are unique,<br> so we’re here to create<br> unique experiences for<br> you!
+                        <br><br>Share your ideas with us
+                    </p>
+                    <button class="make-enquiry">MAKE AN ENQUIRY</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Phần đăng ký -->
+    <div class="footer-subscribe">
+        <div class="container subscribe-inner">
+            <i class="fas fa-envelope"></i>
+            <form class="subscribe">
+                <input type="email" placeholder="Enter Your Email" required />
+            </form>
+            <button type="submit" class="subscribe-btn">SUBSCRIBE</button>
+        </div>
+    </div>
+
+    <!-- Phần bản quyền -->
+    <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+            <p>Copyright© Vietnamstay 2025, All Right Reserved</p>
+        </div>
+    </div>
+</body>
+
+</html>

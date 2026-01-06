@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<script src="script.js"></script>
+
+<body>
+    <header>
+        <div class="header-top">
+            <div class="social-media">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="contact">
+                <span><i class="fas fa-phone"></i> Live Chat | Call +84 915 118 628</span>
+            </div>
+            <div class="language">
+                <span><i class="fas fa-globe"></i> English</span>
+                <span>Deutsch</span>
+                <span>Espanol</span>
+                <span>Francais</span>
+                <span>Italiano</span>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <div class="header-logo">
+                    <a href="home.html">
+                        <img src="images/Logo.png" alt="S" class="logo-stay" />
+                    </a>
+                </div>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="nav-menu" id="navMenu">
+                    <div class="menu-item">
+                        <a href="#destinations" class="nav-link">DESTINATIONS</a>
+                        <div class="mega-menu">
+                            <div class="mega-grid">
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>VIETNAM</span></a>
+                                </div>
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>LAOS</span></a>
+                                </div>
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>CAMBODIA</span></a>
+                                </div>
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>THAILAND</span></a>
+                                </div>
+                            </div>
+                            <button class="mega-footer-btn">Multi-Country</button>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <a href="#tours" class="nav-link">TOURS</a>
+                        <div class="mega-menu tours-menu">
+                            <div class="tour-grid">
+                                <div class="tour-column">
+                                    <button class="tour-btn">By Destinations</button>
+                                    <ul>
+                                        <li>Vietnam</li>
+                                        <li>Laos</li>
+                                        <li>Cambodia</li>
+                                        <li>Thailand</li>
+                                        <li>Multi-Destinations</li>
+                                    </ul>
+                                </div>
+
+                                <div class="tour-column">
+                                    <button class="tour-btn">By Themes</button>
+                                    <ul>
+                                        <li>Family</li>
+                                        <li>Couple</li>
+                                        <li>Luxury</li>
+                                        <li>Authentic</li>
+                                        <li>Relax</li>
+                                    </ul>
+                                </div>
+
+                                <div class="tour-column">
+                                    <button class="tour-btn">Suggested Combination</button>
+                                    <ul>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                    </ul>
+                                </div>
+
+                                <div class="tour-column">
+                                    <button class="tour-btn">Duration</button>
+                                    <ul>
+                                        <li>1–5 days</li>
+                                        <li>6–10 days</li>
+                                        <li>11–15 days</li>
+                                        <li>7-12 days</li>
+                                        <li>> 15 days</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <a href="#about" class="nav-link">ABOUT US</a>
+                        <div class="mega-menu about-menu">
+                            <div class="about-grid">
+                                <div class="about-left">
+                                    <img src="images/Rectangle 51.png" alt="About Vietnamstay" />
+                                </div>
+                                <div class="about-right">
+                                    <div class="about-buttons">
+                                        <button class="about-btn" onclick="window.location.href='about_us.html'">About
+                                            Vietnamstay</button>
+                                        <button class="about-btn" onclick="window.location.href='our_services.html'">Our
+                                            Services</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="review.html">REVIEW</a>
+                    <button class="quote-btn" onclick="window.location.href='qoute.html'">REQUEST A QUOTE</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="itinerary-banner">
+        <h1>VIETNAM TRAVEL</h1>
+    </section>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-services">
+        <a href="home.html">Home</a>
+        <span>></span>
+        <p>Destination</p>
+        <span>></span>
+        <p>Vietnam</p>
+    </div>
+
+    <div class="overviews">
+        <h2>Overview</h2>
+        <div class="content-wrapper">
+            <div class="text-left">
+                <p>This fascinating Southeast Asian nation has undergone a total renewal after decades of war and
+                    destruction. A
+                    tropical paradise of hospitable people, Vietnam has plenty to offer. Its bustling cities, pristine
+                    beaches,
+                    emerald rice paddies, and exuberant pagodas make the perfect backdrop for a memorable holiday. </p>
+                <p>Trek scenic routes in the north, dive in cosmopolitan Hanoi or Ho Chi Minh City, relax on golden sand
+                    beaches
+                    or sail the pristine waters of Ha Long Bay on a charming junk ship.</p>
+                <div class="info-list">
+                    <p><strong>Capital:</strong> Hanoi</p>
+                    <p><strong>Language:</strong> Vietnamese</p>
+                    <p><strong>Population:</strong> 100.9 million (2024)</p>
+                    <p><strong>Currency:</strong> Vietnamese Dong (VND)</p>
+                    <p><strong>Time zone:</strong> UTC +7</p>
+                    <p><strong>Call code:</strong> +84</p>
+                </div>
+            </div>
+            <div class="image-section">
+                <div class="big-img">
+                    <img id="mainImage"
+                        src="https://dulichviet.com.vn/images/bandidau/danh-sach-nhung-buc-anh-viet-nam-lot-top-anh-dep-the-gioi.jpg"
+                        alt="Vietnam landscape">
+                </div>
+
+                <div class="small-imgs">
+                    <img src="https://cdn-media.sforum.vn/storage/app/media/anh-dep-35.jpg" alt="Rice terraces"
+                        onclick="swapImage(this)">
+
+                    <img src="https://www.elle.vn/wp-content/uploads/2017/07/25/hinh-anh-dep-1.jpg" alt="Ha Long Bay"
+                        onclick="swapImage(this)">
+                </div>
+            </div>
+        </div>
+        <button class="see-alls" onclick="window.location.href='overview.html'">
+            See Details <i class="fas fa-angle-double-right"></i>
+        </button>
+    </div>
+
+    <div class="five-btn">
+        <div class="nam-nut">
+            <button class="btn-1">Travel Ideas</button>
+            <button class="btn-1">When to Go</button>
+            <button class="btn-1">Where to Go</button>
+            <button class="btn-1">Cuisine</button>
+            <button class="btn-1">Travel Tips</button>
+        </div>
+    </div>
+
+    <section class="ideas-map">
+        <h1>Travel Ideas</h1>
+        <p>Explore our Vietnam sample itineraries to inspire your travel planning<br>
+            The itineraries can be easily customized and adapted to your personal interests and preferences</p>
+        <div class="tours-grid">
+            <div class="tour-card">
+                <img src="images/adobestock_337232364.png" alt="">
+                <div class="tour-info">
+                    <h3>Vietnam Vacation</h3>
+                    <div class="tour-tags">
+                        <span>VNM01</span>
+                        <span>Vietnam</span>
+                        <span>16 days</span>
+                        <span>For couple</span>
+                    </div>
+                    <div class="tour-bottom">
+                        <div class="price-text">
+                            From <span>1500 USD</span>
+                        </div>
+                        <button class="details-btn" onclick="window.location.href='itinerary.html'">
+                            Details <img src="images/eye.png" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="tour-card">
+                <img src="images/adobestock_337232364 (1).png" alt="">
+                <div class="tour-info">
+                    <h3>Vietnam Holiday</h3>
+                    <div class="tour-tags">
+                        <span>VNM01</span>
+                        <span>Vietnam</span>
+                        <span>16 days</span>
+                        <span>For couple</span>
+                    </div>
+                    <div class="tour-bottom">
+                        <div class="price-text">
+                            From <span>1500 USD</span>
+                        </div>
+                        <button class="details-btn" onclick="window.location.href='itinerary.html'">
+                            Details <img src="images/eye.png" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="tour-card">
+                <img src="images/adobestock_337232364 (2).png" alt="">
+                <div class="tour-info">
+                    <h3>The Pearls of Indochina</h3>
+                    <div class="tour-tags">
+                        <span>VNM01</span>
+                        <span>Vietnam</span>
+                        <span>16 days</span>
+                        <span>For couple</span>
+                    </div>
+                    <div class="tour-bottom">
+                        <div class="price-text">
+                            From <span>1500 USD</span>
+                        </div>
+                        <button class="details-btn" onclick="window.location.href='itinerary.html'">
+                            Details <img src="images/eye.png" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="tour-card">
+                <img src="images/adobestock_337232364 (3).png" alt="">
+                <div class="tour-info">
+                    <h3>Vietnam Family Vacation</h3>
+                    <div class="tour-tags">
+                        <span>VNM01</span>
+                        <span>Vietnam</span>
+                        <span>16 days</span>
+                        <span>For couple</span>
+                    </div>
+                    <div class="tour-bottom">
+                        <div class="price-text">
+                            From <span>1500 USD</span>
+                        </div>
+                        <button class="details-btn" onclick="window.location.href='itinerary.html'">
+                            Details <img src="images/eye.png" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="see-alls" onclick="window.location.href='tours.html'">
+            See All <i class="fas fa-angle-double-right"></i>
+        </button>
+    </section>
+
+    <section class="when-go">
+        <h2>When to Go</h2>
+        <p>Vietnam boasts a diverse climate, with four distinctive seasons.<br>
+            Throughout the year, there are delightful destinations to explore across the country</p>
+        <table class="weather-table">
+            <thead>
+                <tr>
+                    <th>REGION</th>
+                    <th>1<br>Jan</th>
+                    <th>2<br>Feb</th>
+                    <th>3<br>Mar</th>
+                    <th>4<br>Apr</th>
+                    <th>5<br>May</th>
+                    <th>6<br>Jun</th>
+                    <th>7<br>Jul</th>
+                    <th>8<br>Aug</th>
+                    <th>9<br>Sep</th>
+                    <th>10<br>Oct</th>
+                    <th>11<br>Nov</th>
+                    <th>12<br>Dec</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th class="region-label">NORTHERN</th>
+                    <td><span class="weather-icon">❄️</span></td>
+                    <td><span class="weather-icon">❄️</span></td>
+                    <td><span class="weather-icon">🌧️</span></td>
+                    <td><span class="weather-icon">☀️</span></td>
+                    <td><span class="weather-icon">🌦️</span></td>
+                    <td><span class="weather-icon">⛅</span></td>
+                    <td><span class="weather-icon">🌦️</span></td>
+                    <td><span class="weather-icon">⛅</span></td>
+                    <td><span class="weather-icon">⛅</span></td>
+                    <td><span class="weather-icon">☀️</span></td>
+                    <td><span class="weather-icon">☀️</span></td>
+                    <td><span class="weather-icon">❄️</span></td>
+                </tr>
+                <tr>
+                    <th class="region-label">CENTRAL</th>
+                    <td><span class="weather-icon">🌧️</span></td>
+                    <td><span class="weather-icon">🌧️</span></td>
+                    <td><span class="weather-icon">☀️</span></td>
+                    <td><span class="weather-icon">☀️</span></td>
+                    <td><span class="weather-icon">🌦️</span></td>
+                    <td><span class="weather-icon">🌦️</span></td>
+                    <td><span class="weather-icon">🌦️</span></td>
+                    <td><span class="weather-icon">🌦️</span></td>
+                    <td><span class="weather-icon">⛅</span></td>
+                    <td><span class="weather-icon">🌧️</span></td>
+                    <td><span class="weather-icon">🌧️</span></td>
+                    <td><span class="weather-icon">🌧️</span></td>
+                </tr>
+                <tr>
+                    <th class="region-label">SOUTHERN</th>
+                    <td><span class="weather-icon">☀️</span></td>
+                    <td><span class="weather-icon">☀️</span></td>
+                    <td><span class="weather-icon">☀️</span></td>
+                    <td><span class="weather-icon">☀️</span></td>
+                    <td><span class="weather-icon">🌦️</span></td>
+                    <td><span class="weather-icon">🌦️</span></td>
+                    <td><span class="weather-icon">🌦️</span></td>
+                    <td><span class="weather-icon">⛅</span></td>
+                    <td><span class="weather-icon">⛅</span></td>
+                    <td><span class="weather-icon">⛅</span></td>
+                    <td><span class="weather-icon">☀️</span></td>
+                    <td><span class="weather-icon">☀️</span></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="legend">
+            <div class="legend-item">
+                <div class="weather-icon">☀️</div>
+                <p>Pleasant weather, no rain</p>
+            </div>
+            <div class="legend-item">
+                <div class="weather-icon">⛅</div>
+                <p>High heat and humidity</p>
+            </div>
+            <div class="legend-item">
+                <div class="weather-icon">🌦️</div>
+                <p>Tropical climate, possible intermittent rain</p>
+            </div>
+            <div class="legend-item">
+                <div class="weather-icon">🌧️</div>
+                <p>Tropical climate, high chances of rain</p>
+            </div>
+            <div class="legend-item">
+                <div class="weather-icon">⛈️</div>
+                <p>Possible risk of typhoons and storms</p>
+            </div>
+            <div class="legend-item">
+                <div class="weather-icon">❄️</div>
+                <p>Possible risk of typhoons and storms</p>
+            </div>
+        </div>
+
+        <button class="see-alls" onclick="window.location.href='when_go.html'">
+            See Details <i class="fas fa-angle-double-right"></i>
+        </button>
+    </section>
+
+    <section class="where-go">
+        <h2>Where to Go</h2>
+        <p>Vietnam offers a diverse range of destinations, from bustling cities to serene coastal regions<br>
+            Each location offers unique attractions, from historical sites and cultural experiences to natural beauty
+            and adventure activities</p>
+        <div class="location">
+            <img src="images/Rectangle 56.png" alt="">
+            <div class="choose">
+                <h3>Choose Location</h3>
+                <div class="locations">
+                    <div class="locations-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Sapa</span>
+                    </div>
+                </div>
+                <div class="locations">
+                    <div class="locations-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Halong Bay</span>
+                    </div>
+                </div>
+                <div class="locations">
+                    <div class="locations-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <a href="where_go.html" class="nav-linkss"><span>Hanoi</span></a>
+                    </div>
+                </div>
+                <div class="locations">
+                    <div class="locations-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Ninh Binh</span>
+                    </div>
+                </div>
+                <div class="locations">
+                    <div class="locations-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Hue</span>
+                    </div>
+                </div>
+                <div class="locations">
+                    <div class="locations-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Da Nang</span>
+                    </div>
+                </div>
+                <div class="locations">
+                    <div class="locations-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Hoi An</span>
+                    </div>
+                </div>
+                <div class="locations">
+                    <div class="locations-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Nha Trang</span>
+                    </div>
+                </div>
+                <div class="locations">
+                    <div class="locations-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Ho Chi Minh City</span>
+                    </div>
+                </div>
+                <div class="locations">
+                    <div class="locations-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Can Tho</span>
+                    </div>
+                </div>
+                <div class="locations">
+                    <div class="locations-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Phu Quoc</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cuisine">
+        <h2>Cuisine</h2>
+        <p>The Vietnamese love their food and cooks make the most of each region's abundance produce and special
+            ingredients to make their meals.<br>
+            Northern food is known for its simplicity the dishes of central Vietnam are generous in spice and quantity;
+            Southerners like to add sugar</p>
+        <div class="cuisine-food">
+            <div class="cuisine-card">
+                <img src="https://cdn.tgdd.vn/2020/12/CookProduct/Thuc-an-nhanh-la-gi-tac-hai-cua-thuc-an-nhanh-va-cac-loai-tot-cho-suc-khoe-1-1200x676.jpg"
+                    alt="">
+                <div class="cuisine-label">Phở</div>
+            </div>
+
+            <div class="cuisine-card">
+                <img src="https://bizweb.dktcdn.net/100/339/225/files/thuc-an-nhanh.jpg?v=1627638748869" alt="">
+                <div class="cuisine-label">Bánh mỳ</div>
+            </div>
+
+            <div class="cuisine-card">
+                <img src="https://cdn.tgdd.vn/2020/12/CookProduct/Thuc-an-nhanh-la-gi-tac-hai-cua-thuc-an-nhanh-va-cac-loai-tot-cho-suc-khoe-1-1200x676.jpg"
+                    alt="">
+                <div class="cuisine-label">Bún Chả</div>
+            </div>
+
+            <div class="cuisine-card">
+                <img src="https://bizweb.dktcdn.net/100/339/225/files/thuc-an-nhanh.jpg?v=1627638748869" alt="">
+                <div class="cuisine-label">Cơm tấm</div>
+            </div>
+        </div>
+        <div class="destination-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+        <button class="see-alls" onclick="window.location.href='cuisine.html'">
+            See All <i class="fas fa-angle-double-right"></i>
+        </button>
+    </section>
+
+    <section class="tips">
+        <h2>Travel Tips</h2>
+        <p>The Vietnamese love their food and cooks make the most of each region's abundance produce and special
+            ingredients to make their meals.<br>
+            Northern food is known for its simplicity the dishes of central Vietnam are generous in spice and quantity;
+            Southerners like to add sugar</p>
+
+        <div class="contents-wrapper">
+            <div class="accordion-container">
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <span class="accordion-title">Visa</span>
+                        <div class="accordion-icon"></div>
+                    </div>
+                    <div class="accordion-content">
+                        <p class="accordion-text">
+                            Vietnam is a vibrant melting pot of cultures and traditions, where diverse ethnicities such
+                            as Chinese, Malay, Indian, and Eurasian communities coexist harmoniously. This rich cultural
+                            landscape, originally shaped by the Austronesian people from Taiwan, has evolved over the
+                            years, drawing influences from various Chinese dynasties and other Asian cultures. The
+                            result is a quintessentially cosmopolitan Singaporean culture, celebrated through local
+                            customs that emphasize the importance of family, respect for elders, and communal harmony.
+                            The architecture, languages, and everyday life of the country reflect this eclectic
+                            heritage, creating a unique and striking cultural identity.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <span class="accordion-title">Health & Safety</span>
+                        <div class="accordion-icon"></div>
+                    </div>
+                    <div class="accordion-content">
+                        <p class="accordion-text">
+                            Vietnam is a vibrant melting pot of cultures and traditions, where diverse ethnicities such
+                            as Chinese, Malay, Indian, and Eurasian communities coexist harmoniously. This rich cultural
+                            landscape, originally shaped by the Austronesian people from Taiwan, has evolved over the
+                            years, drawing influences from various Chinese dynasties and other Asian cultures. The
+                            result is a quintessentially cosmopolitan Singaporean culture, celebrated through local
+                            customs that emphasize the importance of family, respect for elders, and communal harmony.
+                            The architecture, languages, and everyday life of the country reflect this eclectic
+                            heritage, creating a unique and striking cultural identity.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <span class="accordion-title">Electricity</span>
+                        <div class="accordion-icon"></div>
+                    </div>
+                    <div class="accordion-content">
+                        <p class="accordion-text">
+                            Vietnam is a vibrant melting pot of cultures and traditions, where diverse ethnicities such
+                            as Chinese, Malay, Indian, and Eurasian communities coexist harmoniously. This rich cultural
+                            landscape, originally shaped by the Austronesian people from Taiwan, has evolved over the
+                            years, drawing influences from various Chinese dynasties and other Asian cultures. The
+                            result is a quintessentially cosmopolitan Singaporean culture, celebrated through local
+                            customs that emphasize the importance of family, respect for elders, and communal harmony.
+                            The architecture, languages, and everyday life of the country reflect this eclectic
+                            heritage, creating a unique and striking cultural identity.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <span class="accordion-title">Currency, Exchange & ATM</span>
+                        <div class="accordion-icon"></div>
+                    </div>
+                    <div class="accordion-content">
+                        <p class="accordion-text">
+                            Vietnam is a vibrant melting pot of cultures and traditions, where diverse ethnicities such
+                            as Chinese, Malay, Indian, and Eurasian communities coexist harmoniously. This rich cultural
+                            landscape, originally shaped by the Austronesian people from Taiwan, has evolved over the
+                            years, drawing influences from various Chinese dynasties and other Asian cultures. The
+                            result is a quintessentially cosmopolitan Singaporean culture, celebrated through local
+                            customs that emphasize the importance of family, respect for elders, and communal harmony.
+                            The architecture, languages, and everyday life of the country reflect this eclectic
+                            heritage, creating a unique and striking cultural identity.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <span class="accordion-title">Time Zone & Working Hours</span>
+                        <div class="accordion-icon"></div>
+                    </div>
+                    <div class="accordion-content">
+                        <p class="accordion-text">
+                            Vietnam is a vibrant melting pot of cultures and traditions, where diverse ethnicities such
+                            as Chinese, Malay, Indian, and Eurasian communities coexist harmoniously. This rich cultural
+                            landscape, originally shaped by the Austronesian people from Taiwan, has evolved over the
+                            years, drawing influences from various Chinese dynasties and other Asian cultures. The
+                            result is a quintessentially cosmopolitan Singaporean culture, celebrated through local
+                            customs that emphasize the importance of family, respect for elders, and communal harmony.
+                            The architecture, languages, and everyday life of the country reflect this eclectic
+                            heritage, creating a unique and striking cultural identity.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <span class="accordion-title">Transportation</span>
+                        <div class="accordion-icon"></div>
+                    </div>
+                    <div class="accordion-content">
+                        <p class="accordion-text">
+                            Vietnam is a vibrant melting pot of cultures and traditions, where diverse ethnicities such
+                            as Chinese, Malay, Indian, and Eurasian communities coexist harmoniously. This rich cultural
+                            landscape, originally shaped by the Austronesian people from Taiwan, has evolved over the
+                            years, drawing influences from various Chinese dynasties and other Asian cultures. The
+                            result is a quintessentially cosmopolitan Singaporean culture, celebrated through local
+                            customs that emphasize the importance of family, respect for elders, and communal harmony.
+                            The architecture, languages, and everyday life of the country reflect this eclectic
+                            heritage, creating a unique and striking cultural identity.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <span class="accordion-title">Internet</span>
+                        <div class="accordion-icon"></div>
+                    </div>
+                    <div class="accordion-content">
+                        <p class="accordion-text">
+                            Vietnam is a vibrant melting pot of cultures and traditions, where diverse ethnicities such
+                            as Chinese, Malay, Indian, and Eurasian communities coexist harmoniously. This rich cultural
+                            landscape, originally shaped by the Austronesian people from Taiwan, has evolved over the
+                            years, drawing influences from various Chinese dynasties and other Asian cultures. The
+                            result is a quintessentially cosmopolitan Singaporean culture, celebrated through local
+                            customs that emphasize the importance of family, respect for elders, and communal harmony.
+                            The architecture, languages, and everyday life of the country reflect this eclectic
+                            heritage, creating a unique and striking cultural identity.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <span class="accordion-title">Post & Communication</span>
+                        <div class="accordion-icon"></div>
+                    </div>
+                    <div class="accordion-content">
+                        <p class="accordion-text">
+                            Vietnam is a vibrant melting pot of cultures and traditions, where diverse ethnicities such
+                            as Chinese, Malay, Indian, and Eurasian communities coexist harmoniously. This rich cultural
+                            landscape, originally shaped by the Austronesian people from Taiwan, has evolved over the
+                            years, drawing influences from various Chinese dynasties and other Asian cultures. The
+                            result is a quintessentially cosmopolitan Singaporean culture, celebrated through local
+                            customs that emphasize the importance of family, respect for elders, and communal harmony.
+                            The architecture, languages, and everyday life of the country reflect this eclectic
+                            heritage, creating a unique and striking cultural identity.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <span class="accordion-title">Travel Formalities</span>
+                        <div class="accordion-icon"></div>
+                    </div>
+                    <div class="accordion-content">
+                        <p class="accordion-text">
+                            Vietnam is a vibrant melting pot of cultures and traditions, where diverse ethnicities such
+                            as Chinese, Malay, Indian, and Eurasian communities coexist harmoniously. This rich cultural
+                            landscape, originally shaped by the Austronesian people from Taiwan, has evolved over the
+                            years, drawing influences from various Chinese dynasties and other Asian cultures. The
+                            result is a quintessentially cosmopolitan Singaporean culture, celebrated through local
+                            customs that emphasize the importance of family, respect for elders, and communal harmony.
+                            The architecture, languages, and everyday life of the country reflect this eclectic
+                            heritage, creating a unique and striking cultural identity.
+                        </p>
+                    </div>
+                </div>
+
+                <button class="see-alls" onclick="window.location.href='travel_tips.html'">
+                    See All <i class="fas fa-angle-double-right"></i>
+                </button>
+            </div>
+
+            <div class="image-container">
+                <img src="https://cdn.24h.com.vn/upload/3-2024/images/2024-07-05/0-0-1720167470-15-width700height560.jpg"
+                    alt="Ha Long Bay Vietnam">
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Steps -->
+    <section class="booking-steps">
+        <div class="container">
+            <h2>Book Your Tours with Ease</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <img src="images/Mail icon.png">
+                    </div>
+                    <h3>Request for Quote</h3>
+                    <p>Send us a FREE quote request via the customized travel form!</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <img src="images/Modify.png">
+                    </div>
+                    <h3>Modify the Tour</h3>
+                    <p>Once you receive your quote, you can adjust it to best suit your needs.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <img src="images/Confir.png">
+                    </div>
+                    <h3>Confirming Your Trip</h3>
+                    <p>Send us your trip confirmation and down payment will validate your order.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">
+                        <img src="images/Frame.png">
+                    </div>
+                    <h3>Booking Services</h3>
+                    <p>Once confirmed, Vietnam stay Travel goes to work to book the best services for you.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">05</div>
+                    <div class="step-icon">
+                        <img src="images/Group 70.png">
+                    </div>
+                    <h3>Happy Travel!</h3>
+                    <p>It’s time to pack your suitcase to take your desires to a new world to explore. Have a safe
+                        journey!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main container">
+            <!-- Cột 1 -->
+            <div class="footer-col about">
+                <div class="footer-logo">
+                    <img src="images/Logo.png" alt="S" class="logo-s" />
+                </div>
+                <div class="footer-about-row">
+                    <p>
+                        With more than 20 years of experience in creating customized tours for travelers, Vietnamstay
+                        commits to providing you with the highest standard of service along with authentic and unique
+                        experience for your vacations in Vietnam, Cambodia, Laos, Thailand, and more destinations in
+                        Asia.
+                    </p>
+                    <img src="images/TRip.png" alt="Tripadvisor" class="tripadvisor-badge" />
+                </div>
+            </div>
+            <div class="footer-links">
+                <!-- Cột 2 -->
+                <div class="footer-col">
+                    <h4>Destinations</h4>
+                    <ul>
+                        <li><a href="#">Vietnam</a></li>
+                        <li><a href="#">Laos</a></li>
+                        <li><a href="#">Cambodia</a></li>
+                        <li><a href="#">Thailand</a></li>
+                        <li><a href="#">China</a></li>
+                        <li><a href="#">Malaysia</a></li>
+                        <li><a href="#">Bali (Indonesia)</a></li>
+                        <li><a href="#">India</a></li>
+                        <li><a href="#">Japan</a></li>
+                        <li><a href="#">South Korea</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 3 -->
+                <div class="footer-col">
+                    <h4>Tour Styles</h4>
+                    <ul>
+                        <li><a href="#">Family</a></li>
+                        <li><a href="#">Couple</a></li>
+                        <li><a href="#">Luxury</a></li>
+                        <li><a href="#">Authentic</a></li>
+                        <li><a href="#">Relax</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 4 -->
+                <div class="footer-col">
+                    <h4>About us</h4>
+                    <ul>
+                        <li><a href="#">About Realistic Asia</a></li>
+                        <li><a href="#">Our Team</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Term and Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">News</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 5 -->
+                <div class="footer-col">
+                    <h4>Connect Us</h4>
+                    <div class="social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p>
+                        We know you are unique,<br> so we’re here to create<br> unique experiences for<br> you!
+                        <br><br>Share your ideas with us
+                    </p>
+                    <button class="make-enquiry">MAKE AN ENQUIRY</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Phần đăng ký -->
+    <div class="footer-subscribe">
+        <div class="container subscribe-inner">
+            <i class="fas fa-envelope"></i>
+            <form class="subscribe">
+                <input type="email" placeholder="Enter Your Email" required />
+            </form>
+            <button type="submit" class="subscribe-btn">SUBSCRIBE</button>
+        </div>
+    </div>
+
+    <!-- Phần bản quyền -->
+    <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+            <p>Copyright© Vietnamstay 2025, All Right Reserved</p>
+        </div>
+    </div>
+</body>
+
+</html>

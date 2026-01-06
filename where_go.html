@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<script src="script.js"></script>
+
+<body>
+    <header>
+        <div class="header-top">
+            <div class="social-media">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="contact">
+                <span><i class="fas fa-phone"></i> Live Chat | Call +84 915 118 628</span>
+            </div>
+            <div class="language">
+                <span><i class="fas fa-globe"></i> English</span>
+                <span>Deutsch</span>
+                <span>Espanol</span>
+                <span>Francais</span>
+                <span>Italiano</span>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <div class="header-logo">
+                    <a href="home.html">
+                        <img src="images/Logo.png" alt="S" class="logo-stay" />
+                    </a>
+                </div>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="nav-menu" id="navMenu">
+                    <div class="menu-item">
+                        <a href="#destinations" class="nav-link">DESTINATIONS</a>
+                        <div class="mega-menu">
+                            <div class="mega-grid">
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>VIETNAM</span></a>
+                                </div>
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>LAOS</span></a>
+                                </div>
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>CAMBODIA</span></a>
+                                </div>
+                                <div class="mega-item">
+                                    <img src="https://cms.junglebosstours.com/assets/0a767e37-3aa6-45e5-9222-6caeb8983e45?format=webp"
+                                        alt="">
+                                    <a href="page.html"><span>THAILAND</span></a>
+                                </div>
+                            </div>
+                            <button class="mega-footer-btn">Multi-Country</button>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <a href="#tours" class="nav-link">TOURS</a>
+                        <div class="mega-menu tours-menu">
+                            <div class="tour-grid">
+                                <div class="tour-column">
+                                    <button class="tour-btn">By Destinations</button>
+                                    <ul>
+                                        <li>Vietnam</li>
+                                        <li>Laos</li>
+                                        <li>Cambodia</li>
+                                        <li>Thailand</li>
+                                        <li>Multi-Destinations</li>
+                                    </ul>
+                                </div>
+
+                                <div class="tour-column">
+                                    <button class="tour-btn">By Themes</button>
+                                    <ul>
+                                        <li>Family</li>
+                                        <li>Couple</li>
+                                        <li>Luxury</li>
+                                        <li>Authentic</li>
+                                        <li>Relax</li>
+                                    </ul>
+                                </div>
+
+                                <div class="tour-column">
+                                    <button class="tour-btn">Suggested Combination</button>
+                                    <ul>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                        <li>Vietnam-Laos-Cambodia...</li>
+                                    </ul>
+                                </div>
+
+                                <div class="tour-column">
+                                    <button class="tour-btn">Duration</button>
+                                    <ul>
+                                        <li>1–5 days</li>
+                                        <li>6–10 days</li>
+                                        <li>11–15 days</li>
+                                        <li>7-12 days</li>
+                                        <li>> 15 days</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <a href="#about" class="nav-link">ABOUT US</a>
+                        <div class="mega-menu about-menu">
+                            <div class="about-grid">
+                                <div class="about-left">
+                                    <img src="images/Rectangle 51.png" alt="About Vietnamstay" />
+                                </div>
+                                <div class="about-right">
+                                    <div class="about-buttons">
+                                        <button class="about-btn" onclick="window.location.href='about_us.html'">About
+                                            Vietnamstay</button>
+                                        <button class="about-btn" onclick="window.location.href='our_services.html'">Our
+                                            Services</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="review.html">REVIEW</a>
+                    <button class="quote-btn" onclick="window.location.href='qoute.html'">REQUEST A QUOTE</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="itinerary-banner">
+        <h1>Where to Go</h1>
+    </section>
+
+    <div class="breadcrumb-services">
+        <a href="home.html">Home</a>
+        <span>></span>
+        <p>Destination</p>
+        <span>></span>
+        <p>Vietnam</p>
+        <span>></span>
+        <p>Where to Go</p>
+    </div>
+
+    <div class="overview-container">
+        <div class="main-column">
+            <main class="main-content">
+                <h1>Hanoi</h1>
+
+                <div class="post-meta">
+                    <div class="meta-left">
+                        <span><i class="far fa-calendar"></i> 6/6/2025</span>
+                        <span><i class="far fa-user"></i> admin</span>
+                    </div>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="content-text">
+                    Hanoi is arguably Asia's most charming capital city. Hanoi, meaning – where the river bends, sits on
+                    the Red River Delta, which has sustained the city's prosperity for over a thousand years. Unlike
+                    other cities in Vietnam and the region, Hanoi has managed to modernize with some grace, retaining
+                    its old world charm.
+                </div>
+
+                <div class="content-text">
+                    While you could easily spend days just exploring Hanoi and its many landmarks, the city will also
+                    serve as a launch pad from which to explore much of Vietnam's enchanting northern region.
+                </div>
+
+                <div class="content-text">
+                    <h2 class="section-titles">Top things to do in Hanoi</h2>
+                    <p>Sample the street food</p>
+                </div>
+
+                <div class="img-wrapper">
+                    <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/0a/35/09/7a.jpg"
+                        class="main-image">
+                    <p class="image-caption">Hanoi</p>
+                </div>
+
+                <div class="content-text">
+                    For an authentic taste of Hanoi, look to the street kitchens of the Old Quarter. Steaming pots of
+                    its star anise-infused Phở broth simmer on every corner; while every day, the scent of bún chả fills
+                    the air as barbecued pork sizzles over hot coals.
+                </div>
+
+                <div class="content-text">
+                    <p>Stroll the Old Quarter</p>
+                </div>
+
+                <div class="img-wrapper">
+                    <img src="https://cdn.hoabinhevents.com/hbt/wp-content/uploads/2025/01/22105911/architectural-features-filled-with-nostalgia-are-easily-spotted-in-hanoi.jpg"
+                        class="main-image">
+                    <p class="image-caption">Hanoi</p>
+                </div>
+
+                <div class="content-text">
+                    Hanoi’s Old Quarter serves up a sensory overload. Wisps of incense drift out onto streets from
+                    ancient temples, while the clang of blacksmiths’ hammers mingles with mobile fruit sellers’ call.
+                    Jump in a cyclo and tour this intoxicating maze.
+                </div>
+
+                <div class="img-wrapper">
+                    <img src="https://cms.getnomad.app/uploads/vnpphoduongtauhanoi9_d9667255d5.jpg"
+                        class="main-image">
+                    <p class="image-caption">Hanoi</p>
+                </div>
+
+                <div class="content-text">
+                    Hanoi’s Old Quarter serves up a sensory overload. Wisps of incense drift out onto streets from
+                    ancient temples, while the clang of blacksmiths’ hammers mingles with mobile fruit sellers’ call.
+                    Jump in a cyclo and tour this intoxicating maze.
+                </div>
+            </main>
+
+            <div class="tags">
+                <span class="tags-label">Tags</span>
+                <a href="#" class="tag">Timeless beauty</a>
+                <a href="#" class="tag">Vietnam</a>
+                <a href="#" class="tag">climate</a>
+                <a href="#" class="tag">geography</a>
+                <a href="#" class="tag">main cities</a>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="post-navigation">
+                <a href="#" class="nav-links nav-prev">
+                    <i class="fas fa-arrow-left"></i>
+                    <span>Previous post</span>
+                </a>
+
+                <a href="#" class="nav-links nav-next">
+                    <span>Next post</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <h2 class="sidebar-title">VIETNAM</h2>
+                <ul class="sidebar-menu">
+                    <li><a href="#">Overview <i class="fas fa-angle-double-right"></i></a></li>
+                    <li><a href="#">Travel Ideas <i class="fas fa-angle-double-right"></i></a></li>
+                    <li><a href="#">When to go <i class="fas fa-angle-double-right"></i></a></li>
+                    <li><a href="#">Where to go <i class="fas fa-angle-double-right"></i></a></li>
+                    <li><a href="#">Cuisine <i class="fas fa-angle-double-right"></i></a></li>
+                    <li><a href="#">Travel Tips <i class="fas fa-angle-double-right"></i></a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-section">
+                <h3 class="related-posts-title">RELATED POSTS</h3>
+
+                <div class="related-post">
+                    <img src="https://vj-prod-website-cms.s3.ap-southeast-1.amazonaws.com/11631977530156-1738636566373.jpg"
+                        alt="Related post" class="related-post-image">
+                    <div class="related-post-content">
+                        <h3>Visit Vietnam in Spring</h3>
+                        <p>The Socialist Republic of Vietnam's political system is defined by a single-party, the
+                            communist party.</p>
+                    </div>
+                </div>
+
+                <div class="related-post">
+                    <img src="https://evivatour.com/wp-content/uploads/2021/11/Peach-blossoms-in-Sapa-Vietnam.jpg"
+                        alt="Related post" class="related-post-image">
+                    <div class="related-post-content">
+                        <h3>Visit Vietnam in Spring</h3>
+                        <p>The Socialist Republic of Vietnam's political system is defined by a single-party, the
+                            communist party.</p>
+                    </div>
+                </div>
+
+                <div class="related-post">
+                    <img src="https://frontiertravelvietnam.com/uploads/LJ/In-Which-Season-Should-You-Visit-Ha-Giang-9.jpg"
+                        alt="Related post" class="related-post-image">
+                    <div class="related-post-content">
+                        <h3>Visit Vietnam in Spring</h3>
+                        <p>The Socialist Republic of Vietnam's political system is defined by a single-party, the
+                            communist party.</p>
+                    </div>
+                </div>
+
+                <div class="related-post">
+                    <img src="https://sapanomad.com/wp-content/uploads/Spring-In-Sapa.jpg" alt="Related post"
+                        class="related-post-image">
+                    <div class="related-post-content">
+                        <h3>Visit Vietnam in Spring</h3>
+                        <p>The Socialist Republic of Vietnam's political system is defined by a single-party, the
+                            communist party.</p>
+                    </div>
+                </div>
+
+                <div class="related-post">
+                    <img src="https://lirp.cdn-website.com/9c039c04/dms3rep/multi/opt/du-xuan-net-dep-van-hoa-cua-nguoi-viet-nhung-diem-den-du-xuan-2025-danh-cho-tin-do-du-lich-2-640w.jpg"
+                        alt="Related post" class="related-post-image">
+                    <div class="related-post-content">
+                        <h3>Visit Vietnam in Spring</h3>
+                        <p>The Socialist Republic of Vietnam's political system is defined by a single-party, the
+                            communist party.</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Contact CTA -->
+    <section class="contact-cta1">
+        <h2>Already have ideas in mind?</h2>
+        <p>Share with us and Let’s create your own itinerary!</p>
+        <button class="contact-btn" onclick="window.location.href='qoute.html'">MAKE AN ENQUIRY</button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main container">
+            <!-- Cột 1 -->
+            <div class="footer-col about">
+                <div class="footer-logo">
+                    <img src="images/Logo.png" alt="S" class="logo-s" />
+                </div>
+                <div class="footer-about-row">
+                    <p>
+                        With more than 20 years of experience in creating customized tours for travelers, Vietnamstay
+                        commits to providing you with the highest standard of service along with authentic and unique
+                        experience for your vacations in Vietnam, Cambodia, Laos, Thailand, and more destinations in
+                        Asia.
+                    </p>
+                    <img src="images/TRip.png" alt="Tripadvisor" class="tripadvisor-badge" />
+                </div>
+            </div>
+            <div class="footer-links">
+                <!-- Cột 2 -->
+                <div class="footer-col">
+                    <h4>Destinations</h4>
+                    <ul>
+                        <li><a href="#">Vietnam</a></li>
+                        <li><a href="#">Laos</a></li>
+                        <li><a href="#">Cambodia</a></li>
+                        <li><a href="#">Thailand</a></li>
+                        <li><a href="#">China</a></li>
+                        <li><a href="#">Malaysia</a></li>
+                        <li><a href="#">Bali (Indonesia)</a></li>
+                        <li><a href="#">India</a></li>
+                        <li><a href="#">Japan</a></li>
+                        <li><a href="#">South Korea</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 3 -->
+                <div class="footer-col">
+                    <h4>Tour Styles</h4>
+                    <ul>
+                        <li><a href="#">Family</a></li>
+                        <li><a href="#">Couple</a></li>
+                        <li><a href="#">Luxury</a></li>
+                        <li><a href="#">Authentic</a></li>
+                        <li><a href="#">Relax</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 4 -->
+                <div class="footer-col">
+                    <h4>About us</h4>
+                    <ul>
+                        <li><a href="#">About Realistic Asia</a></li>
+                        <li><a href="#">Our Team</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Term and Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">News</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 5 -->
+                <div class="footer-col">
+                    <h4>Connect Us</h4>
+                    <div class="social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p>
+                        We know you are unique,<br> so we’re here to create<br> unique experiences for<br> you!
+                        <br><br>Share your ideas with us
+                    </p>
+                    <button class="make-enquiry">MAKE AN ENQUIRY</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Phần đăng ký -->
+    <div class="footer-subscribe">
+        <div class="container subscribe-inner">
+            <i class="fas fa-envelope"></i>
+            <form class="subscribe">
+                <input type="email" placeholder="Enter Your Email" required />
+            </form>
+            <button type="submit" class="subscribe-btn">SUBSCRIBE</button>
+        </div>
+    </div>
+
+    <!-- Phần bản quyền -->
+    <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+            <p>Copyright© Vietnamstay 2025, All Right Reserved</p>
+        </div>
+    </div>
+</body>
+
+</html>
